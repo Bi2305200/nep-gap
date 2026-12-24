@@ -21,6 +21,13 @@ Làm một phóng sự ngắn bằng tiếng Việt, có một chi tiết khiế
 3. Với sách, kiểm tra đúng tựa, tác giả, ấn bản, mối liên hệ với câu chuyện. Gợi đọc bằng một câu cụ thể. Chỉ thêm sản phẩm và liên kết đã xác nhận. Nêu rõ quan hệ tiếp thị nếu có, không tự nhận đã đọc hay dùng sản phẩm.
 4. Chọn giọng Việt có quyền sử dụng, ưu tiên bản thu của người kể khi có. Viết riêng cách phát âm số, ngày và tên nước ngoài cho bộ đọc, giữ chính tả gốc trên hình. Chia câu dài thành ý 7–20 từ, ngắt 0,15–0,45 giây, nghe lại và sửa đoạn vấp. Không mạo danh giọng người khác. Ghi nhận giọng tổng hợp khi dùng. Không cam kết vượt bộ nhận diện.
 
+## Nhịp và giọng của kênh
+
+- Mặc định đọc ở 1,10×. Đọc rõ tên, năm và con số. Chừa nửa nhịp sau câu hỏi, hạ nhẹ tốc độ ở ý kết. Giữ một người kể xuyên suốt clip, đổi giọng khi sang clip tiếp theo. Nghe thử không làm thay đổi lượt.
+- Với Nếp Gấp, chọn “Đổi mỗi clip” để xoay giữa 10 giọng kể VieNeu tại máy. Khi dựng bằng JSON, thay giá trị voice bằng tên giọng cụ thể. Ưu tiên giọng khác tập trước, thử lần lượt Quỳnh Anh, Thiện Minh, Thục Đoan và Thanh Bình. Chọn rhythm là story cho kể chuyện, fast cho bản tin, relax cho nhịp thư thả hoặc even cho nhịp đều. Nghe các câu đầu và tên riêng ở tốc độ xuất.
+- Chỉ dùng FPT.AI khi người dựng chọn kết nối. Dùng mục Giọng trong ứng dụng để nhập khóa riêng. Dịch vụ nhận văn bản và có thể tính phí. Không đưa khóa vào dự án, ảnh chụp, mã nguồn hoặc GitHub. Với bản thu thật, giữ tốc độ thu gốc trừ khi được yêu cầu.
+- Khi dùng bảng hạng để gợi chuyện, ghi rõ mối liên hệ. Không xem một kịch bản soạn sẵn là chuyện mới chỉ vì thay câu mở đầu. Kiểm tra lịch sử đã dựng, đổi đề tài nếu trùng.
+
 ## Ảnh và bố cục
 
 - Tìm trực tiếp trong nguồn gốc, cơ quan lưu trữ, Wikimedia Commons hoặc ảnh do người dùng cung cấp. Mở trang từng ảnh, kiểm tra chú thích, tác giả, ngày và điều kiện sử dụng. Xem ảnh để đối chiếu với cảnh. Phân biệt chân dung thời khác, phiên bản phục dựng và ảnh đúng sự kiện. Ghi rõ nếu là tư liệu minh họa.
@@ -39,7 +46,8 @@ Có thể làm độc lập bằng công cụ dựng sẵn có, hoặc dùng Nep
   "youtube": "",
   "source": "",
   "voice": "Quỳnh Anh",
-  "pace": 1,
+  "pace": 1.1,
+  "rhythm": "story",
   "width": 1080,
   "music": "paper",
   "volume": 65,
